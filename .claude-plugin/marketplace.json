@@ -1,0 +1,11 @@
+{
+  "name": "jskilla",
+  "owner": { "name": "Josh Vandergrift" },
+  "plugins": [
+    {
+      "name": "jskilla",
+      "source": "./",
+      "description": "Josh's agent skills: team-build, appleify, grill-me, unslop, bruh."
+    }
+  ]
+}
