@@ -4,8 +4,11 @@ Josh's agent skills, in the open Agent Skills format (one folder per skill, each
 
 | Skill | What it does |
 |---|---|
+| `sabri` | Writes marketing emails in a brash, funny, numbers-heavy style that teaches one play per email, honest and permission-based |
 | `team-build` | Builds a feature with a model team: Opus, Gemini and Grok propose and debate, Fable plans, Opus builds, Codex reviews, Opus fixes |
+| `bastian` | Writes marketing emails in a quirky, one-line-at-a-time style built on open loops and trailing dots, honest and permission-based |
 | `appleify` | Design polish pass: fixes inconsistent container widths, orphaned words and other alignment problems |
+| `fill-me-in` | Catches you up on a workspace: detailed state of the work, then a 3-5 sentence plain-words summary of the feature |
 | `grill-me` | Interviews you about a plan until every branch is resolved |
 | `unslop` | Cuts AI tells from writing |
 | `bruh` | Restates the last message in plain language |
@@ -38,7 +41,7 @@ Plugin skills are namespaced: `/jskilla:team-build`.
 
 Run it in a session whose model is Fable. It also needs these CLIs installed and signed in on the same machine:
 
-- `gemini` (or `agy`)
+- `agy` (Antigravity CLI, for Gemini)
 - `grok`
 - `codex`
 

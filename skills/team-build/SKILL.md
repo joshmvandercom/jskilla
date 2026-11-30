@@ -11,7 +11,7 @@ Build one feature end to end using several models, each in the role it is best p
 | ---------------------------------------------- | -------------------- | ------------------------------------------------------------------ |
 | Lead: brief, design, final plan, orchestration | Fable (this session) | you                                                                |
 | Proposer 1                                     | Opus 5.5             | subagent with model `opus`                                         |
-| Proposer 2                                     | Gemini               | `gemini -p` (or `agy -p` if only the Antigravity CLI is installed) |
+| Proposer 2                                     | Gemini               | `agy -p` (the Antigravity CLI)                                      |
 | Proposer 3                                     | Grok                 | `grok -p`                                                          |
 | Builder and fixer                              | Opus 5.5             | subagent with model `opus`                                         |
 | Adversarial reviewer                           | Codex                | `codex exec` in the read-only sandbox                              |
@@ -30,7 +30,7 @@ Assume this runs inside an app such as Conductor, where the session already sits
 
 ## Step 0: Preflight
 
-1. Run `command -v gemini agy grok codex` to see which CLIs exist. Flags change between releases, so if an invocation below fails, read `<cli> --help` and adapt rather than guessing.
+1. Run `command -v agy grok codex` to see which CLIs exist. Flags change between releases, so if an invocation below fails, read `<cli> --help` and adapt rather than guessing.
 2. Run `git status`. If the workspace has uncommitted changes that are not part of this feature, note them so they are not confused with the build later.
 3. Handle anything missing honestly:
    - A missing proposer: continue with the ones available as long as there are at least two, and name the missing one in the final report. Never stand in a Claude model for Gemini or Grok and label it as theirs.
@@ -58,7 +58,7 @@ Prompt for each: the brief, then
 Invocations:
 
 - Opus: subagent, model `opus`, told it is read-only for this task.
-- Gemini: `gemini -p "$(cat $SCRATCH/proposal-prompt.md)" > $SCRATCH/proposal-gemini.md`
+- Gemini: `agy -p "$(cat $SCRATCH/proposal-prompt.md)" > $SCRATCH/proposal-gemini.md`. Do not use the older `gemini` CLI, even if it is installed.
 - Grok: `grok --no-auto-update -p "$(cat $SCRATCH/proposal-prompt.md)" > $SCRATCH/proposal-grok.md`
 
 Save Opus's answer to `$SCRATCH/proposal-opus.md`. Afterwards run `git status`; headless CLIs can have write access, so if a proposer changed any file, revert that change.
