@@ -154,5 +154,6 @@ If a request conflicts with this rule, write the honest version and say what you
    - Hedges. This voice does not hedge.
    - Fancy words: utilize, leverage, elevate, unlock, facilitate.
    - Em dashes and curly quotes.
+   - "That's the whole thing." Also "the whole thing" as a wrap-up, and lines built the same way ("that's the whole secret", "that's the whole idea"). Cut it, or say the specific thing.
    - Any line that could sit unchanged in a competitor's email.
    - Jokes, nicknames or catchphrases lifted from another writer. Invent the sender's own.

@@ -2,7 +2,7 @@
 
 > Original example written for the `bastian` skill. The business, people, numbers and dates are invented. Do not reuse them as facts.
 
-Loops opened: who "she" is and what she nearly did (subject), what happened three months later (line 5), why the 22-year-olds claim is wrong (aside), what "the whole secret" is. All closed before the offer. The P.S. opens and closes one more.
+Loops opened: who "she" is and what she nearly did (subject), what happened three months later (line 5), why the 22-year-olds claim is wrong (aside), what "the secret" is. All closed before the offer. The P.S. opens and closes one more.
 
 **Subject:** she almost drove home
 
@@ -56,7 +56,7 @@ She went straight back up.
 
 That's it.
 
-That's the whole secret.
+That's the secret.
 
 Nobody is good on day one.
 

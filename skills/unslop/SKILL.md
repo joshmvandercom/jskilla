@@ -52,6 +52,7 @@ Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 23. **Filler phrases.** "In order to" becomes "To". "Due to the fact that" becomes "Because". "It is important to note that" gets deleted.
 24. **Excessive hedging.** "could potentially possibly be argued that it might" becomes "may".
 25. **Generic conclusions.** "The future looks bright." State specific plans or facts.
+34. **"That's the whole thing."** "The whole thing" used as a wrap-up, and lines built the same way ("that's the whole secret", "that's the whole point"). Delete, or name the specific thing.
 
 ### Jargon
 
